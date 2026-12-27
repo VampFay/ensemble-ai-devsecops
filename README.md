@@ -3,7 +3,6 @@
 [![CI](https://github.com/VampFay/ensemble-ai-devsecops/actions/workflows/ensemble-ai.yml/badge.svg)](https://github.com/VampFay/ensemble-ai-devsecops/actions/workflows/ensemble-ai.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](pyproject.toml)
-[![Tests](https://img.shields.io/badge/tests-16%20passed-brightgreen.svg)](tests/)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED.svg?logo=docker&logoColor=white)](Dockerfile)
 
 Autonomous DevSecOps multi-agent pipeline that triages SAST findings, proves exploitability, patches vulnerable code, and audits fixes across PHP, Python, and Node.js targets.
